@@ -8,6 +8,7 @@
 - `labs/NN_.../images/` — 그 회차 이미지. 이름: `NN_장비_장면.jpg` (예: `01_pipette_tip.jpg`)
 - `templates/` — 틀
 - `labs/NN_.../report/` — 제출 보고서: `content.js`(본문), `figures/`(원리 그림 + `figs.py`), 생성된 `.docx`·미리보기 `.pdf`
+- `lectures/` — 이론 강의(화요일) 기록: `README.md`(강의 목록), `NN_주제.md`(강의별 정리), `시험대비_핵심정리.md`. 전사본 원문은 올리지 않는다
 - `tools/report-builder/` — 보고서 생성(`build.js`)·검증(`check.py`) 도구. 사용법은 그 폴더 README
 
 ## 저장소에 올리지 않는 것 (공개 저장소)
