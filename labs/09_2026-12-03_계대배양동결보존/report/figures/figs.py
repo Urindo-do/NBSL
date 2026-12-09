@@ -197,7 +197,7 @@ b1.set_xlim(0, 150); b1.set_ylim(-205, 15)
 b1.set_xlabel('시간 (분)', fontsize=9); b1.set_ylabel('온도 (°C)', fontsize=9)
 b1.set_title('(a) 처음 몇 시간: 천천히 얼리기', fontsize=10)
 b1.legend(fontsize=7.6, loc='lower right'); b1.tick_params(labelsize=8)
-b1.text(14, 5, '시작: +4 °C 차가운 동결 배지', fontsize=7.8, color='#555', va='bottom')
+b1.text(14, 5, '+4 °C에서 시작한다고 가정', fontsize=7.8, color='#555', va='bottom')
 b2.set_xlim(0, 30); b2.set_ylim(-205, 15)
 th = [0, 1.4, 24, 24.3, 30]
 tv = [4, -80, -80, -185, -185]
